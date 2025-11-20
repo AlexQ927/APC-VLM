@@ -10,14 +10,14 @@ cd $VISION_MODULES_DIR
 # Grounding DINO
 git clone git@github.com:IDEA-Research/GroundingDINO.git
 cd GroundingDINO
-pip install -e .
+pip install -e . --no-build-isolation
 cd ..
 echo "* [INFO] Installed Grounding DINO"
 
 # Depth Pro
 git clone git@github.com:apple/ml-depth-pro.git
 cd ml-depth-pro
-pip install -e .
+pip install -e . --no-build-isolation
 cd ..
 echo "* [INFO] Installed Depth Pro"
 
